@@ -1,36 +1,68 @@
-# Intelligent Hybrid RF-OWC 6G Network
+<p align="center">
+  <img src="assets/banner.svg" alt="Intelligent Hybrid RF-OWC 6G Network banner" width="100%" />
+</p>
 
-<p align="center"><strong>Independent research-grade simulator for AI-driven hybrid radio-frequency and optical wireless communication networks, adaptive resource allocation, mobility-aware link orchestration, beam-steering proxies, cross-layer optimization, and photonic-enabled wireless systems.</strong></p>
+<h1 align="center">Intelligent Hybrid RF-OWC 6G Network</h1>
+
+<p align="center">
+  <b>A research-grade synthetic 6G network simulator for AI-assisted orchestration across radio-frequency and optical wireless communication links.</b>
+</p>
 
 <p align="center">
   <a href="../../actions/workflows/python-checks.yml"><img src="../../actions/workflows/python-checks.yml/badge.svg" alt="Python checks"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1f6feb.svg" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/default%20data-synthetic%206G%20network%20traces-2ad4c9.svg" alt="Synthetic data">
-  <img src="https://img.shields.io/badge/project-independent%20research%20simulator-f59e0b.svg" alt="Independent research simulator">
+  <img alt="Status" src="https://img.shields.io/badge/status-research--prototype-7C3AED?style=for-the-badge" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img alt="6G" src="https://img.shields.io/badge/6G-Hybrid--RF--OWC-06B6D4?style=for-the-badge" />
+  <img alt="AI Networking" src="https://img.shields.io/badge/AI--Networking-Adaptive--Orchestration-F59E0B?style=for-the-badge" />
+  <img alt="License" src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" />
 </p>
 
-> **Independent simulator boundary:** this repository uses fictional synthetic users, application traffic, mobility traces, RF channel states, optical wireless channel states, and photonic-efficiency proxies by default. It is an independent research simulator only. It is not telecom infrastructure control software, spectrum-management software, base-station firmware, deployable network equipment, or certified photonic integrated circuit design software.
+---
+
+## Overview
+
+**Intelligent Hybrid RF-OWC 6G Network** is an independent academic research prototype for studying how future wireless systems can intelligently coordinate **radio-frequency (RF)** and **optical wireless communication (OWC)** links. It uses fictional synthetic users, applications, mobility traces, RF channel states, OWC channel states, blockage events, and photonic-efficiency proxies to compare transparent orchestration policies.
+
+The project focuses on one research question: **can AI-inspired hybrid orchestration improve service quality by balancing throughput, latency, reliability, mobility, blockage risk, handover cost, and energy efficiency?**
+
+It is useful for research and teaching in:
+
+- 6G and beyond wireless network simulation.
+- Hybrid RF and optical wireless communication.
+- AI-assisted link selection and resource allocation.
+- Mobility-aware and blockage-aware networking.
+- Cross-layer optimization and edge intelligence.
+- Photonic-enabled wireless system modeling.
+- Reproducible network-performance evaluation.
+
+> **Independent simulator boundary:** This repository is a synthetic research simulator only. It is not telecom infrastructure control software, spectrum-management software, base-station firmware, deployable network equipment, emergency-routing logic, or certified photonic integrated circuit design software.
+
+<p align="center">
+  <img src="assets/network-dashboard.svg" alt="Hybrid RF-OWC 6G dashboard preview" width="92%" />
+</p>
 
 ---
 
 ## Research objective
 
-Can AI-driven orchestration of hybrid RF and optical wireless communication links improve future 6G service delivery by dynamically balancing throughput, latency, reliability, mobility, blockage, beam steering, and energy efficiency according to application needs?
+Can AI-driven orchestration of hybrid RF and optical wireless communication links improve future 6G service delivery by dynamically balancing throughput, latency, reliability, mobility, blockage, beam-steering proxies, and energy efficiency according to application needs?
 
 | Research question | Evidence generated locally |
-| --- | --- |
-| When should traffic use RF versus OWC? | Link decision table and policy rationale |
-| Which policy best balances throughput, latency, reliability, and energy? | Policy comparison table |
-| How do blockage and mobility affect optical wireless links? | Mobility and blockage summary |
-| Can photonic efficiency improve hybrid wireless decisions? | Photonic-efficiency proxy in scheduling |
-| Which applications are hardest to serve? | Application-quality report |
-| Can experiments remain reproducible? | Hash-chained audit ledger |
+|---|---|
+| When should traffic use RF, OWC, or hybrid routing? | Link decision table and decision-rationale records |
+| Which policy best balances throughput, latency, reliability, and energy? | Policy comparison table and service-satisfaction metrics |
+| How do blockage and mobility affect optical wireless links? | Mobility and blockage summary with OWC utilization impact |
+| Can photonic-efficiency proxies improve scheduling decisions? | Energy-aware and adaptive-hybrid policy comparison |
+| Which application classes are hardest to serve? | Application-quality report across synthetic service types |
+| Can experiments remain reproducible? | CSV outputs, Markdown report, figures, and hash-chained audit ledger |
 
 ---
 
 ## Architecture
 
-<p align="center"><img src="assets/rf_owc_architecture.svg" alt="Hybrid RF-OWC 6G architecture" width="100%"></p>
+<p align="center">
+  <img src="assets/rf_owc_architecture.svg" alt="Hybrid RF-OWC 6G architecture" width="100%" />
+</p>
 
 ```mermaid
 flowchart LR
@@ -41,6 +73,27 @@ flowchart LR
   E --> F[Throughput, latency, reliability, energy metrics]
   F --> G[Reports, figures, and audit ledger]
 ```
+
+<p align="center">
+  <img src="assets/rf-owc-workflow.svg" alt="Responsible RF-OWC research workflow" width="92%" />
+</p>
+
+The simulator intentionally starts with transparent baselines before claiming stronger AI behavior. Each scheduling decision should be inspectable through policy rules, input features, and exported rationale.
+
+---
+
+## Core capabilities
+
+| Capability | What it does | Why it matters |
+|---|---|---|
+| Synthetic 6G trace generation | Creates fictional users, applications, mobility states, and traffic demand | Enables safe experimentation without operator or subscriber data |
+| RF channel simulation | Models RF coverage, interference, mobility impact, latency, and throughput proxies | Provides a robust mobility baseline |
+| OWC channel simulation | Models line-of-sight score, blockage risk, beam-alignment error, and optical throughput proxies | Captures high-capacity but blockage-sensitive optical links |
+| Prediction layer | Produces rolling demand, mobility, and blockage estimates | Supports proactive orchestration instead of reactive switching only |
+| Link orchestration | Compares RF-only, OWC-preferred, latency-aware, energy-aware, and adaptive-hybrid policies | Makes policy trade-offs measurable |
+| Photonic-efficiency proxy | Adds an interpretable energy-efficiency signal for OWC decisions | Supports photonic-enabled wireless research ideas without overclaiming hardware accuracy |
+| QoS evaluation | Measures throughput, latency, reliability, handover rate, utilization, and service satisfaction | Connects network behavior to application requirements |
+| Audit logging | Writes reproducible run metadata through a hash-chained ledger | Helps preserve experiment traceability |
 
 ---
 
@@ -68,6 +121,12 @@ Optional controls:
 
 ```bash
 python scripts/run_synthetic_rf_owc_lab.py --users 96 --time-steps 144 --seed 42
+```
+
+Run tests:
+
+```bash
+python -m pytest
 ```
 
 ---
@@ -99,24 +158,24 @@ outputs/figures/synthetic_application_quality.png
 
 ## Orchestration policies included
 
-| Policy | Purpose |
-| --- | --- |
-| `rf_only` | Coverage and mobility baseline |
-| `owc_preferred` | Optical wireless capacity-first baseline |
-| `latency_aware` | Selects links based on latency and reliability conditions |
-| `energy_aware` | Uses OWC when photonic efficiency and blockage conditions are favorable |
-| `adaptive_hybrid` | AI-inspired scheduler using demand, mobility, blockage, channel quality, and photonic-efficiency proxies |
+| Policy | Purpose | Expected behavior |
+|---|---|---|
+| `rf_only` | Coverage and mobility baseline | Reliable fallback with lower peak capacity |
+| `owc_preferred` | Optical wireless capacity-first baseline | High throughput when line-of-sight is stable |
+| `latency_aware` | Link selection based on latency and reliability conditions | Better for XR, control, and time-sensitive traffic |
+| `energy_aware` | Uses OWC when photonic efficiency and blockage conditions are favorable | Studies energy-efficiency trade-offs |
+| `adaptive_hybrid` | AI-inspired policy using demand, mobility, blockage, channel quality, and photonic-efficiency proxies | Balances service satisfaction across applications |
 
 ---
 
 ## What the system evaluates
 
 | Area | Examples |
-| --- | --- |
+|---|---|
 | RF channel quality | RF interference, mobility impact, RF throughput and latency |
 | OWC channel quality | Line-of-sight score, blockage probability, beam-alignment error |
-| Prediction | Rolling traffic demand, mobility, and blockage prediction |
-| Resource allocation | RF/OWC link selection and served throughput |
+| Prediction | Rolling traffic demand, mobility risk, blockage risk |
+| Resource allocation | RF/OWC link selection, served throughput, fairness of resource use |
 | Beam steering | Synthetic beam-alignment and steering-load proxy |
 | Photonic integration | Synthetic photonic-efficiency gain proxy for OWC decisions |
 | Service quality | Throughput, latency, reliability, handover rate, energy cost |
@@ -124,11 +183,14 @@ outputs/figures/synthetic_application_quality.png
 
 ---
 
-## Independent research boundary
+## Research safeguards
 
-This project is an independent research simulator. Real-world use would require radio and optical hardware validation, channel measurements, regulatory review, operator integration, safety engineering, security review, photonic design validation, and expert oversight.
-
-The system should never be used as the sole basis for spectrum control, public network operation, emergency communication routing, base-station behavior, access-point firmware, or safety-critical connectivity decisions.
+- Synthetic traces only; no real operator, subscriber, device, or geolocation data.
+- Transparent policy baselines before stronger AI claims.
+- RF and OWC assumptions should be reported with every result.
+- Photonic efficiency is a proxy, not a validated photonic circuit model.
+- Adaptive scheduling is research logic, not production network control.
+- Results should be reported with the independent simulator boundary.
 
 ---
 
@@ -150,6 +212,9 @@ docs/
   methodology.md
   synthetic_lab.md
   independent_research_boundary.md
+  governance-and-ethics.md
+  reproducibility-playbook.md
+  publication-readiness-plan.md
   report_template.md
 tests/
   test_synthetic.py
@@ -161,9 +226,37 @@ tests/
 
 ---
 
+## Documentation
+
+- [`docs/governance-and-ethics.md`](docs/governance-and-ethics.md): responsible-use boundary for RF/OWC simulation work.
+- [`docs/reproducibility-playbook.md`](docs/reproducibility-playbook.md): experiment-record checklist and evidence-bundle rules.
+- [`docs/publication-readiness-plan.md`](docs/publication-readiness-plan.md): roadmap for turning the simulator into a stronger research artifact.
+- [`docs/methodology.md`](docs/methodology.md): simulation and evaluation methodology.
+- [`docs/synthetic_lab.md`](docs/synthetic_lab.md): synthetic lab usage and output interpretation.
+
+---
+
+## Future extensions
+
+| Extension | Requirement before claiming results |
+|---|---|
+| Realistic RF channel model | Literature-based assumptions and parameter documentation |
+| Realistic OWC blockage model | Measurement-backed indoor/outdoor blockage assumptions |
+| Reinforcement learning scheduler | Transparent baselines, ablation, safety constraints, and replay logs |
+| Security-aware orchestration | Threat model for jamming, spoofing, beam hijacking, and control-plane attacks |
+| Hardware-informed photonic model | Optical hardware parameters and validation source |
+| External simulator comparison | Documented benchmark and reproducible configuration |
+
+---
+
 ## Limitations
 
-- Synthetic traces validate the pipeline but do not prove real-world network performance.
-- The photonic-efficiency term is a transparent proxy, not a validated photonic circuit model.
-- The adaptive scheduler is an interpretable research baseline, not production AI control logic.
-- Real deployments require hardware, regulatory, security, and operator validation.
+1. Synthetic traces validate the pipeline but do not prove real-world network performance.
+2. The photonic-efficiency term is a transparent proxy, not a validated photonic circuit model.
+3. The adaptive scheduler is an interpretable research baseline, not production AI control logic.
+4. RF and OWC assumptions are simplified for reproducible experimentation.
+5. Real deployments require hardware validation, regulatory review, cybersecurity testing, operator integration, and field measurement campaigns.
+
+## License
+
+Released under the [MIT License](LICENSE). Real operator data, subscriber traces, telecom credentials, and hardware-control logic are not included.
