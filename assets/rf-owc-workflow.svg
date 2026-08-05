@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-label="Responsible RF OWC 6G research workflow">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#eef2ff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0f172a" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+    <style>.title{font:800 28px Arial,Helvetica,sans-serif;fill:#0f172a}.box{fill:#fff;stroke:#cbd5e1;stroke-width:2}.h{font:800 16px Arial,Helvetica,sans-serif;fill:#0f172a}.p{font:500 12px Arial,Helvetica,sans-serif;fill:#64748b}.num{font:800 18px Arial,Helvetica,sans-serif;fill:#fff}</style>
+  </defs>
+  <rect width="1100" height="420" rx="28" fill="url(#bg)"/>
+  <text class="title" x="550" y="48" text-anchor="middle">Leakage-Aware Hybrid RF–OWC 6G Research Workflow</text>
+  <g filter="url(#shadow)">
+    <g transform="translate(55 105)"><rect class="box" width="155" height="120" rx="20"/><circle cx="28" cy="30" r="17" fill="#0ea5e9"/><text class="num" x="28" y="36" text-anchor="middle">1</text><text class="h" x="28" y="72">Synthetic traces</text><text class="p" x="28" y="96">users, traffic, mobility</text></g>
+    <g transform="translate(255 105)"><rect class="box" width="155" height="120" rx="20"/><circle cx="28" cy="30" r="17" fill="#7c3aed"/><text class="num" x="28" y="36" text-anchor="middle">2</text><text class="h" x="28" y="72">Channel states</text><text class="p" x="28" y="96">RF + OWC + blockage</text></g>
+    <g transform="translate(455 105)"><rect class="box" width="155" height="120" rx="20"/><circle cx="28" cy="30" r="17" fill="#059669"/><text class="num" x="28" y="36" text-anchor="middle">3</text><text class="h" x="28" y="72">Prediction</text><text class="p" x="28" y="96">traffic and mobility risk</text></g>
+    <g transform="translate(655 105)"><rect class="box" width="155" height="120" rx="20"/><circle cx="28" cy="30" r="17" fill="#f59e0b"/><text class="num" x="28" y="36" text-anchor="middle">4</text><text class="h" x="28" y="72">Orchestration</text><text class="p" x="28" y="96">RF / OWC / hybrid policies</text></g>
+    <g transform="translate(855 105)"><rect class="box" width="155" height="120" rx="20"/><circle cx="28" cy="30" r="17" fill="#ef4444"/><text class="num" x="28" y="36" text-anchor="middle">5</text><text class="h" x="28" y="72">Audit bundle</text><text class="p" x="28" y="96">metrics, figures, ledger</text></g>
+  </g>
+  <g stroke="#2563eb" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M210 165 L255 165"/><path d="M410 165 L455 165"/><path d="M610 165 L655 165"/><path d="M810 165 L855 165"/>
+  </g>
+  <g transform="translate(125 285)" filter="url(#shadow)">
+    <rect width="850" height="82" rx="20" fill="#0f172a"/>
+    <text x="425" y="32" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="800" fill="#f8fafc">Research Safety Boundary</text>
+    <text x="425" y="58" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#cbd5e1">Synthetic simulator only • no spectrum control • no real operator data • no deployment claim without hardware, regulatory, security, and field validation</text>
+  </g>
+</svg>
