@@ -1,17 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
-  <rect width="1100" height="360" fill="#f8fafc"/>
-  <style>
-    .box{fill:white;stroke:#1f2937;stroke-width:2;rx:14}
-    .t{font-family:Arial, sans-serif;font-size:20px;fill:#111827;font-weight:700}
-    .s{font-family:Arial, sans-serif;font-size:14px;fill:#374151}
-    .a{stroke:#2563eb;stroke-width:3;marker-end:url(#arrow)}
-  </style>
-  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker></defs>
-  <rect class="box" x="35" y="95" width="175" height="95"/><text class="t" x="60" y="130">Synthetic 6G</text><text class="s" x="60" y="158">users, apps, mobility</text>
-  <rect class="box" x="250" y="95" width="175" height="95"/><text class="t" x="285" y="130">RF + OWC</text><text class="s" x="285" y="158">channel states</text>
-  <rect class="box" x="465" y="95" width="185" height="95"/><text class="t" x="498" y="130">Prediction</text><text class="s" x="493" y="158">traffic, blockage, mobility</text>
-  <rect class="box" x="690" y="95" width="185" height="95"/><text class="t" x="720" y="130">Orchestration</text><text class="s" x="725" y="158">hybrid RF-OWC decisions</text>
-  <rect class="box" x="915" y="95" width="150" height="95"/><text class="t" x="945" y="130">Metrics</text><text class="s" x="940" y="158">latency, energy, QoS</text>
-  <line class="a" x1="210" y1="142" x2="250" y2="142"/><line class="a" x1="425" y1="142" x2="465" y2="142"/><line class="a" x1="650" y1="142" x2="690" y2="142"/><line class="a" x1="875" y1="142" x2="915" y2="142"/>
-  <text class="s" x="350" y="280">Independent synthetic research simulator only — not deployable telecom control software.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-label="Hybrid RF OWC 6G architecture">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#ecfeff"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0f172a" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#0f766e"/></marker>
+    <style>.title{font:800 28px Arial,Helvetica,sans-serif;fill:#0f172a}.box{fill:#fff;stroke:#cbd5e1;stroke-width:2}.head{font:800 15px Arial,Helvetica,sans-serif;fill:#0f172a}.body{font:500 12px Arial,Helvetica,sans-serif;fill:#64748b}.tag{font:700 12px Arial,Helvetica,sans-serif;fill:#f8fafc}</style>
+  </defs>
+  <rect width="1200" height="410" rx="28" fill="url(#bg)"/>
+  <text class="title" x="600" y="48" text-anchor="middle">AI-Orchestrated Hybrid RF + Optical Wireless 6G Architecture</text>
+  <g filter="url(#shadow)">
+    <rect class="box" x="40" y="112" width="165" height="120" rx="20"/><text class="head" x="122" y="150" text-anchor="middle">Synthetic 6G</text><text class="body" x="122" y="174" text-anchor="middle">users, apps, mobility</text><rect x="72" y="190" width="100" height="26" rx="13" fill="#0ea5e9"/><text class="tag" x="122" y="208" text-anchor="middle">traffic traces</text>
+    <rect class="box" x="245" y="78" width="180" height="104" rx="20"/><text class="head" x="335" y="116" text-anchor="middle">RF Channel</text><text class="body" x="335" y="140" text-anchor="middle">interference, coverage</text><rect x="288" y="154" width="94" height="24" rx="12" fill="#7c3aed"/><text class="tag" x="335" y="171" text-anchor="middle">sub-THz proxy</text>
+    <rect class="box" x="245" y="224" width="180" height="104" rx="20"/><text class="head" x="335" y="262" text-anchor="middle">OWC Channel</text><text class="body" x="335" y="286" text-anchor="middle">LoS, blockage, beam</text><rect x="288" y="300" width="94" height="24" rx="12" fill="#0e7490"/><text class="tag" x="335" y="317" text-anchor="middle">optical link</text>
+    <rect class="box" x="475" y="135" width="190" height="126" rx="20"/><text class="head" x="570" y="172" text-anchor="middle">Prediction Layer</text><text class="body" x="570" y="197" text-anchor="middle">traffic, mobility, blockage</text><text class="body" x="570" y="219" text-anchor="middle">and demand forecasting</text><rect x="514" y="233" width="112" height="24" rx="12" fill="#059669"/><text class="tag" x="570" y="250" text-anchor="middle">edge intelligence</text>
+    <rect class="box" x="715" y="135" width="200" height="126" rx="20"/><text class="head" x="815" y="172" text-anchor="middle">Hybrid Orchestration</text><text class="body" x="815" y="197" text-anchor="middle">RF/OWC link selection</text><text class="body" x="815" y="219" text-anchor="middle">policy rationale + resources</text><rect x="754" y="233" width="122" height="24" rx="12" fill="#f59e0b"/><text class="tag" x="815" y="250" text-anchor="middle">adaptive scheduler</text>
+    <rect class="box" x="965" y="112" width="195" height="120" rx="20"/><text class="head" x="1062" y="150" text-anchor="middle">QoS Evaluation</text><text class="body" x="1062" y="174" text-anchor="middle">latency, reliability, energy</text><rect x="1003" y="190" width="118" height="26" rx="13" fill="#ef4444"/><text class="tag" x="1062" y="208" text-anchor="middle">audit outputs</text>
+  </g>
+  <g stroke="#0f766e" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M205 172 C222 128 232 122 245 126"/><path d="M205 190 C224 254 232 276 245 276"/>
+    <path d="M425 130 C450 145 462 158 475 174"/><path d="M425 276 C450 250 462 228 475 212"/>
+    <path d="M665 198 L715 198"/><path d="M915 198 L965 172"/><path d="M915 222 C940 245 965 268 1000 285"/>
+  </g>
+  <text x="600" y="365" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#475569">Synthetic research architecture only — deployment claims require real channel measurements, hardware validation, security review, and regulatory approval.</text>
 </svg>
