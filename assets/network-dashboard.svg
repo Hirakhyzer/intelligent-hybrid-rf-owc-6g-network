@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-label="Hybrid RF OWC 6G network dashboard preview">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0%" stop-color="#f8fafc"/><stop offset="100%" stop-color="#e0f2fe"/></linearGradient>
+    <linearGradient id="panel" x1="0" x2="1"><stop offset="0%" stop-color="#0f172a"/><stop offset="100%" stop-color="#1e293b"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#0f172a" flood-opacity=".12"/></filter>
+    <style>
+      .title{font:800 29px Arial,Helvetica,sans-serif;fill:#0f172a}.subtitle{font:500 15px Arial,Helvetica,sans-serif;fill:#64748b}.cardtitle{font:700 14px Arial,Helvetica,sans-serif;fill:#475569}.big{font:800 32px Arial,Helvetica,sans-serif;fill:#0f172a}.mini{font:600 12px Arial,Helvetica,sans-serif;fill:#64748b}.white{font:700 15px Arial,Helvetica,sans-serif;fill:#f8fafc}.smallwhite{font:500 12px Arial,Helvetica,sans-serif;fill:#cbd5e1}.axis{font:500 12px Arial,Helvetica,sans-serif;fill:#64748b}
+    </style>
+  </defs>
+  <rect width="1100" height="620" rx="28" fill="url(#bg)"/>
+  <text class="title" x="550" y="48" text-anchor="middle">Hybrid RF–OWC 6G Experiment Dashboard</text>
+  <text class="subtitle" x="550" y="74" text-anchor="middle">synthetic traces • adaptive orchestration • QoS, blockage, reliability, and energy audit</text>
+  <g filter="url(#shadow)">
+    <rect x="55" y="110" width="220" height="106" rx="20" fill="#fff"/><text class="cardtitle" x="80" y="142">Service satisfaction</text><text class="big" x="80" y="182">91.4%</text><text class="mini" x="80" y="203">adaptive hybrid policy</text>
+    <rect x="310" y="110" width="220" height="106" rx="20" fill="#fff"/><text class="cardtitle" x="335" y="142">Median latency</text><text class="big" x="335" y="182">8.7 ms</text><text class="mini" x="335" y="203">latency-aware routing</text>
+    <rect x="565" y="110" width="220" height="106" rx="20" fill="#fff"/><text class="cardtitle" x="590" y="142">OWC utilization</text><text class="big" x="590" y="182">54%</text><text class="mini" x="590" y="203">when LoS is stable</text>
+    <rect x="820" y="110" width="220" height="106" rx="20" fill="#fff"/><text class="cardtitle" x="845" y="142">Reliability</text><text class="big" x="845" y="182">99.1%</text><text class="mini" x="845" y="203">synthetic service target</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="55" y="250" width="465" height="305" rx="24" fill="#fff"/>
+    <text class="cardtitle" x="85" y="286">Policy comparison</text>
+    <line x1="105" y1="500" x2="470" y2="500" stroke="#cbd5e1"/><line x1="105" y1="330" x2="105" y2="500" stroke="#cbd5e1"/>
+    <text class="axis" x="76" y="334">QoS</text><text class="axis" x="74" y="504">0</text>
+    <rect x="135" y="430" width="38" height="70" rx="8" fill="#93c5fd"/><rect x="205" y="398" width="38" height="102" rx="8" fill="#67e8f9"/><rect x="275" y="370" width="38" height="130" rx="8" fill="#a78bfa"/><rect x="345" y="342" width="38" height="158" rx="8" fill="#22c55e"/>
+    <text class="mini" x="154" y="522" text-anchor="middle">RF</text><text class="mini" x="224" y="522" text-anchor="middle">OWC</text><text class="mini" x="294" y="522" text-anchor="middle">Lat.</text><text class="mini" x="364" y="522" text-anchor="middle">Hybrid</text>
+    <path d="M130 385 C195 375 250 350 330 320 S430 300 475 270" fill="none" stroke="#0ea5e9" stroke-width="4"/>
+    <circle cx="475" cy="270" r="6" fill="#0ea5e9"/>
+    <text class="mini" x="345" y="305">adaptive policy improves synthetic objective</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="565" y="250" width="475" height="305" rx="24" fill="url(#panel)"/>
+    <text class="white" x="595" y="286">Hybrid link orchestration trace</text>
+    <text class="smallwhite" x="595" y="310">RF coverage, OWC capacity, blockage, mobility, and energy proxy over time</text>
+    <g transform="translate(600 340)">
+      <line x1="0" y1="170" x2="390" y2="170" stroke="#475569"/><line x1="0" y1="20" x2="0" y2="170" stroke="#475569"/>
+      <path d="M0 122 C45 80 84 95 126 60 S208 40 250 78 S330 118 390 70" fill="none" stroke="#67e8f9" stroke-width="4"/>
+      <path d="M0 74 C40 92 82 118 126 100 S200 60 250 88 S322 120 390 135" fill="none" stroke="#a78bfa" stroke-width="4"/>
+      <path d="M0 145 C55 150 88 130 126 136 S196 160 250 125 S330 88 390 102" fill="none" stroke="#22c55e" stroke-width="4"/>
+      <rect x="18" y="190" width="96" height="26" rx="13" fill="#0e7490"/><text class="smallwhite" x="66" y="208" text-anchor="middle">OWC path</text>
+      <rect x="132" y="190" width="82" height="26" rx="13" fill="#7c3aed"/><text class="smallwhite" x="173" y="208" text-anchor="middle">RF path</text>
+      <rect x="232" y="190" width="110" height="26" rx="13" fill="#047857"/><text class="smallwhite" x="287" y="208" text-anchor="middle">Hybrid QoS</text>
+    </g>
+  </g>
+</svg>
